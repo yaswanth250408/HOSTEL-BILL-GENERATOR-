@@ -1,0 +1,13 @@
+# roll_no,name,room_no,rent_per_month,mess_per_day
+H001,Aarav sharam,A-101,3500,90
+H002,Diya reddy,A-102,3500,90
+H003,Rohan Verma,A-103,3000,85
+H004,Sneha Iyer,B-201,4000,95
+H005,Karthik Rao,B-202,4000,95
+H006,Meera Nair,B-203,3500,90
+H007,Vikram Singh,C-301,3000,85
+H008,Ananya Das,C-302,3000,85
+H009,Imran Khan,C-303,4500,100
+H010,Pooja Patel,D-401,4500,100
+H011,Arjun Mehta,D-402,3500,90
+H012,Lakshmi Devi,D-403,3000,85
